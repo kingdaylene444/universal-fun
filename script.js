@@ -1333,7 +1333,18 @@ function startSpeedSpellerLevel(levelNumber) {
 
 document.querySelectorAll("[data-game]").forEach((button) => {
   button.addEventListener("click", () => {
+    dialog.classList.remove("educational-game-dialog", "educational-game-won", "educational-game-lost");
     dialogTitle.textContent = button.dataset.game;
+    if (button.dataset.game === "Word Wizard") {
+      startSpeedSpellerLevel(3);
+      dialog.showModal();
+      return;
+    }
+    if (["Number Adventure", "Space Explorer", "World Wonders"].includes(button.dataset.game)) {
+      window.dispatchEvent(new CustomEvent("educational-game-open", { detail: { game: button.dataset.game } }));
+      dialog.showModal();
+      return;
+    }
     if (button.dataset.game === "Memory Match") {
       openMemoryDialog();
       dialog.showModal();
