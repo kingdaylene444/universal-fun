@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UNIVERSAL LAB - a safe, fun place for children to learn and play">
+  <title>UNIVERSAL LAB | Learn & Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="UNIVERSAL LAB home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-play">▶</span>
+          <span class="brand-spark">★</span>
+        </span>
+        <span class="brand-name">UNIVERSAL <span>LAB</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-section="home">Home</button>
+        <button class="nav-link" data-section="educational">Educational</button>
+        <button class="nav-link" data-section="fun">Fun Games</button>
+        <button class="nav-link" data-section="puzzle">Puzzle Zone</button>
+        <a class="nav-link" href="#progress">My Progress</a>
+      </nav>
+
+      <button class="profile-button" type="button" aria-label="Open your profile">
+        <img class="profile-avatar" src="assets/daylene-photo.jpg" alt="">
+        <span class="profile-name">Daylene</span>
+        <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 7l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home">
+      <div class="hero-shape hero-shape-one"></div>
+      <div class="hero-shape hero-shape-two"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">★</span> A world of universal fun</p>
+          <h1>Welcome to <span>UNIVERSAL LAB!</span></h1>
+          <p class="hero-text">Universal fun for every learner. Discover, create and play together.</p>
+          <div class="hero-actions">
+            <button class="primary-button" type="button" id="start-playing">
+              Start Playing
+              <span class="button-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="round-button" type="button" id="sound-toggle" aria-label="Turn sound off" aria-pressed="true">
+              <svg class="sound-on" aria-hidden="true" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5zm4.5 3.5a5 5 0 010 7M18 6a8 8 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="A friendly rocket exploring a colorful world">
+          <div class="cloud cloud-one"></div>
+          <div class="cloud cloud-two"></div>
+          <div class="planet">
+            <span class="planet-ring"></span>
+            <span class="planet-face">•ᴗ•</span>
+          </div>
+          <div class="rocket">
+            <div class="rocket-window"></div>
+            <div class="rocket-fin rocket-fin-left"></div>
+            <div class="rocket-fin rocket-fin-right"></div>
+            <div class="rocket-flame"></div>
+          </div>
+          <div class="star star-one">★</div>
+          <div class="star star-two">★</div>
+          <div class="star star-three">✦</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">LEARN & DISCOVER</p>
+          <h2>Educational Games</h2>
+        </div>
+        <button class="see-all" type="button" data-filter-category="educational">See all <span aria-hidden="true">→</span></button>
+      </div>
+
+      <div class="games-grid">
+        <article class="game-card" data-category="educational" data-age="6-10">
+          <div class="game-cover math-cover" role="img" aria-label="Colorful math numbers and shapes">
+            <span class="cover-badge">Math</span>
+            <div class="math-characters"><span>7</span><span>+</span><span>3</span><b>=</b><strong>10</strong></div>
+          </div>
+          <div class="game-info">
+            <div>
+              <h3>Number Adventure</h3>
+              <p>Count, add, and solve!</p>
+            </div>
+            <button class="play-button" type="button" aria-label="Play Number Adventure" data-game="Number Adventure">▶</button>
+          </div>
+          <div class="game-meta"><span>6–10</span><span>Easy</span></div>
+        </article>
+
+        <article class="game-card" data-category="educational" data-age="8-13">
+          <div class="game-cover words-cover" role="img" aria-label="Blocks with letters and a smiling pencil">
+            <span class="cover-badge">English</span>
+            <div class="word-scene">
+              <span class="letter-block block-a">A</span>
+              <span class="letter-block block-b">B</span>
+              <span class="letter-block block-c">C</span>
+              <div class="pencil">✎</div>
+            </div>
+          </div>
+          <div class="game-info">
+            <div>
+              <h3>Word Wizard</h3>
+              <p>Build words and win!</p>
+            </div>
+            <button class="play-button" type="button" aria-label="Play Word Wizard" data-game="Word Wizard">▶</button>
+          </div>
+          <div class="game-meta"><span>8–13</span><span>Medium</span></div>
+        </article>
+
+        <article class="game-card" data-category="educational" data-age="6-13">
+          <div class="game-cover science-cover" role="img" aria-label="Planets and a telescope in space">
+            <span class="cover-badge">Science</span>
+            <div class="space-scene">
+              <div class="small-planet"></div>
+              <div class="telescope"><span></span></div>
+              <div class="science-star">★</div>
+            </div>
+          </div>
+          <div class="game-info">
+            <div>
+              <h3>Space Explorer</h3>
+              <p>Journey through the stars</p>
+            </div>
+            <button class="play-button" type="button" aria-label="Play Space Explorer" data-game="Space Explorer">▶</button>
+          </div>
+          <div class="game-meta"><span>6–13</span><span>Medium</span></div>
+        </article>
+
+        <article class="game-card" data-category="educational" data-age="8-14">
+          <div class="game-cover world-cover" role="img" aria-label="A colorful world map and compass">
+            <span class="cover-badge">Geography</span>
+            <div class="globe">
+              <span class="land land-one"></span>
+              <span class="land land-two"></span>
+              <span class="globe-line"></span>
+            </div>
+            <div class="compass">✦</div>
+          </div>
+          <div class="game-info">
+            <div>
+              <h3>World Wonders</h3>
+              <p>Discover places around Earth</p>
+            </div>
+            <button class="play-button" type="button" aria-label="Play World Wonders" data-game="World Wonders">▶</button>
+          </div>
+          <div class="game-meta"><span>8–14+</span><span>Medium</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="age-section" id="ages">
+      <div class="age-heading">
+        <p class="section-kicker">FIND YOUR LEVEL</p>
+        <h2>Choose Your Age Group</h2>
+        <p>Pick a level that feels just right for you.</p>
+      </div>
+      <div class="age-grid" role="list">
+        <button class="age-card active" type="button" data-age-filter="all" role="listitem">
+          <span class="age-emoji">🌟</span>
+          <strong>All Ages</strong>
+        </button>
+        <button class="age-card" type="button" data-age-filter="6-7" role="listitem">
+          <span class="age-emoji">🐝</span>
+          <strong>6–7</strong>
+          <small>Easy</small>
+        </button>
+        <button class="age-card" type="button" data-age-filter="8-10" role="listitem">
+          <span class="age-emoji">🦊</span>
+          <strong>8–10</strong>
+          <small>Medium</small>
+        </button>
+        <button class="age-card" type="button" data-age-filter="11-13" role="listitem">
+          <span class="age-emoji">🦁</span>
+          <strong>11–13</strong>
+          <small>Advanced</small>
+        </button>
+        <button class="age-card" type="button" data-age-filter="14+" role="listitem">
+          <span class="age-emoji">🚀</span>
+          <strong>14+</strong>
+          <small>Challenging</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="creator-section" id="creator">
+      <div class="creator-visual" aria-label="The young creators of UNIVERSAL LAB">
+        <div class="creator-photo daylene-photo">
+          <img src="assets/daylene-photo.jpg" alt="Daylene Benson Samia">
+          <span>Daylene</span>
+        </div>
+        <div class="creator-photo salma-photo">
+          <img src="assets/salma-abshir.png" alt="Salma Abshir">
+          <span>Salma</span>
+        </div>
+        <span class="creator-star star-yellow">★</span>
+        <span class="creator-star star-red">✦</span>
+      </div>
+      <div class="creator-copy">
+        <p class="section-kicker">FUN FOR EVERYONE</p>
+        <h2>Made for every curious learner</h2>
+        <p>Inspired by Daylene, Salma and young leaders everywhere, learning should be exciting, inclusive and full of imagination.</p>
+        <div class="creator-values" aria-label="Creator values">
+          <span>Inclusive</span>
+          <span>Creative</span>
+          <span>Global</span>
+        </div>
+        <a class="creator-link" href="https://daylenebenson.vercel.app" target="_blank" rel="noopener noreferrer">
+          Visit Daylene's campaign <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="popular-section" id="fun">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">JUST FOR FUN</p>
+          <h2>Popular Fun & Puzzle Games</h2>
+        </div>
+        <button class="see-all" type="button" data-filter-category="fun">See all <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="popular-grid">
+        <article class="popular-card">
+          <div class="popular-art memory-art"><div class="memory-cards"><span>★</span><span>●</span><span>★</span></div></div>
+          <div class="popular-info"><h3>Memory Match</h3><p>Beat the clock. Build a combo!</p><button class="play-button" type="button" data-game="Memory Match" aria-label="Play Memory Match">▶</button></div>
+        </article>
+        <article class="popular-card">
+          <div class="popular-art race-art">
+            <div class="race-skyline"></div>
+            <div class="race-track"><span class="race-road-mark"></span><span class="race-car-mini"><i></i><b></b></span><span class="race-flag">⚑</span></div>
+          </div>
+          <div class="popular-info"><h3>Rainbow Racers</h3><p>Race, earn XP and unlock cars</p><button class="play-button" type="button" data-game="Rainbow Racers" aria-label="Play Rainbow Racers">▶</button></div>
+        </article>
+        <article class="popular-card" id="puzzle">
+          <div class="popular-art animal-art">
+            <div class="animal-sky">☁️</div>
+            <div class="animal-characters"><span>🦊</span><span>🐼</span><span>🦁</span></div>
+          </div>
+          <div class="popular-info"><h3>Animal Sort</h3><p>Rescue buddies. Build wild streaks!</p><button class="play-button" type="button" data-game="Animal Sort" aria-label="Play Animal Sort">▶</button></div>
+        </article>
+        <article class="popular-card">
+          <div class="popular-art treasure-art">
+            <div class="treasure-map"><span>★</span><span class="treasure-path"></span><span>🧭</span></div>
+          </div>
+          <div class="popular-info"><h3>Treasure Trail</h3><p>Explore islands. Find hidden loot!</p><button class="play-button" type="button" data-game="Treasure Trail" aria-label="Play Treasure Trail">▶</button></div>
+        </article>
+        <article class="popular-card">
+          <div class="popular-art shape-art">
+            <div class="shape-pieces"><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="popular-info"><h3>Shape Builder</h3><p>Build houses, rockets &amp; robot buddies!</p><button class="play-button" type="button" data-game="Shape Builder" aria-label="Play Shape Builder">▶</button></div>
+        </article>
+        <article class="popular-card">
+          <div class="popular-art football-roulette-art">
+            <span class="football-preview-ball">⚽</span>
+            <span class="football-preview-flag">🚩</span>
+          </div>
+          <div class="popular-info"><h3>Football Roulette</h3><p>Spin for penalties, free kicks &amp; corners!</p><button class="play-button" type="button" data-game="Football Roulette" aria-label="Play Football Roulette">▶</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="safety-banner" id="parents">
+      <div class="safety-icon" aria-hidden="true">🛡️</div>
+      <div>
+        <p class="section-kicker">SAFE BY DESIGN</p>
+        <h2>Play with confidence</h2>
+        <p>UNIVERSAL LAB has no public chat, inappropriate ads or account required. Learn more about our safety and privacy practices.</p>
+      </div>
+      <button class="secondary-button" type="button" id="parents-button">For Parents & Safety <span aria-hidden="true">→</span></button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <a class="brand" href="#home" aria-label="UNIVERSAL LAB home">
+        <span class="brand-mark" aria-hidden="true"><span class="brand-play">▶</span><span class="brand-spark">★</span></span>
+        <span class="brand-name">UNIVERSAL <span>LAB</span></span>
+      </a>
+      <p>Universal Fun.<br>Limitless Learning!</p>
+      <p class="creator-credit">Created with Daylene &amp; Salma</p>
+    </div>
+    <div class="footer-links">
+      <div><h3>Explore</h3><a href="#games">Educational</a><a href="#fun">Fun Games</a><a href="#puzzle">Puzzle Zone</a></div>
+      <div><h3>Universal Lab</h3><a href="#about">About Us</a><a href="#parents">Parents & Safety</a><a href="#contact">Contact Us</a></div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <dialog class="game-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close game">×</button>
+    <div class="dialog-art" aria-hidden="true">🎮</div>
+    <p class="section-kicker">GET READY</p>
+    <h2 id="dialog-title">Game Title</h2>
+    <p>This activity is ready for you!</p>
+    <button class="primary-button dialog-play" type="button">Play Now <span aria-hidden="true">→</span></button>
+  </dialog>
+
+  <script src="script.js"></script>
+  <script src="football-roulette.js"></script>
+</body>
+</html>
